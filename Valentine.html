@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Icha ❤️</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffebee;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 400px;
+            transition: all 0.5s ease;
+        }
+
+        h1 { color: #d32f2f; margin-bottom: 10px; }
+        p { font-size: 1.2rem; color: #555; }
+
+        .btn-container {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        button {
+            padding: 10px 25px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        #yesBtn { background-color: #ff4081; color: white; }
+        #noBtn { background-color: #bdbdbd; color: white; }
+
+        /* Secret Page Style */
+        .hidden { display: none; }
+        
+        .love-img {
+            width: 100%;
+            border-radius: 15px;
+            margin-top: 15px;
+        }
+
+        .heart {
+            color: #ff4081;
+            font-size: 50px;
+            animation: heartbeat 1.2s infinite;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="page1" class="container">
+        <div class="heart">❤️</div>
+        <h1>Happy Valentine's Day, Icha! 🌹</h1>
+        <p>Will you be my Valentine? ✨</p>
+        
+        <div class="btn-container">
+            <button id="yesBtn" onclick="showLove()">Yes! 😍</button>
+            <button id="noBtn" onmouseover="notApplicable()" onclick="notApplicable()">No 😢</button>
+        </div>
+    </div>
+
+    <div id="page2" class="container hidden">
+        <h1>I knew it! ❤️😘</h1>
+        <p>I love you and you are my forever Valentine! 👩❤️👨</p>
+        <<div class="love-gif">I LOVE U HUBBY 💖</div>
+        <style>.love-gif {
+    width: 100%;
+    height: 220px;
+    background: #111;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: bold;
+    border-radius: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+</style>
+}
+
+        <div class="heart">💖✨🌸</div>
+    </div>
+
+    <script>
+        function notApplicable() {
+            const noBtn = document.getElementById('noBtn');
+            noBtn.innerText = "Not Applicable 🚫";
+            noBtn.style.position = 'absolute';
+            
+            // Makes the button run away so it's hard to click!
+            const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+            const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+            
+            noBtn.style.left = x + 'px';
+            noBtn.style.top = y + 'px';
+        }
+
+        function showLove() {
+            document.getElementById('page1').classList.add('hidden');
+            document.getElementById('page2').classList.remove('hidden');
+            
+            // Optional: LOVE U HUBBY
+            setTimeout(() => {
+                alert("I love you! 💖");
+            }, 500);
+        }
+    </script>
+</body>
+</html>
+
+ 
